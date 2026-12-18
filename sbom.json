@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:19:29Z",
+  "generated": "2026-12-18T15:40:15Z",
   "image": "node",
   "tags": {
     "22-pkg-latest": {
@@ -2461,9 +2461,9 @@
       }
     },
     "26-pkg-latest": {
-      "app_version": "26.15.0",
+      "app_version": "26.15.0_1",
       "arch": "amd64",
-      "generated": "2026-12-15T15:18:34Z",
+      "generated": "2026-12-18T15:38:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2819,7 +2819,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2905,7 +2905,7 @@
               "MIT"
             ],
             "name": "node26",
-            "version": "26.15.0"
+            "version": "26.15.0_1"
           },
           {
             "licenses": [
