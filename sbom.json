@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T15:40:15Z",
+  "generated": "2026-12-23T13:57:43Z",
   "image": "node",
   "tags": {
     "22-pkg-latest": {
-      "app_version": "22.24.0",
+      "app_version": "22.24.0_1",
       "arch": "amd64",
-      "generated": "2026-12-15T15:17:53Z",
+      "generated": "2026-12-23T13:55:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -339,7 +339,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -396,7 +396,7 @@
               "MIT"
             ],
             "name": "node22",
-            "version": "22.24.0"
+            "version": "22.24.0_1"
           },
           {
             "licenses": [
@@ -446,7 +446,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "licenses": [
@@ -1221,9 +1221,9 @@
       }
     },
     "24-pkg-latest": {
-      "app_version": "24.24.0",
+      "app_version": "24.24.0_1",
       "arch": "amd64",
-      "generated": "2026-12-15T15:18:03Z",
+      "generated": "2026-12-23T13:55:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1572,7 +1572,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -1636,7 +1636,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.24.0"
+            "version": "24.24.0_1"
           },
           {
             "licenses": [
@@ -1686,7 +1686,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "licenses": [
@@ -2461,9 +2461,9 @@
       }
     },
     "26-pkg-latest": {
-      "app_version": "26.15.0_1",
+      "app_version": "26.15.1_1",
       "arch": "amd64",
-      "generated": "2026-12-18T15:38:54Z",
+      "generated": "2026-12-23T13:56:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2905,7 +2905,7 @@
               "MIT"
             ],
             "name": "node26",
-            "version": "26.15.0_1"
+            "version": "26.15.1_1"
           },
           {
             "licenses": [
@@ -2955,7 +2955,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "licenses": [
