@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23T13:57:43Z",
+  "generated": "2026-12-24T08:17:34Z",
   "image": "node",
   "tags": {
-    "22-pkg-latest": {
+    "22-pkg-latest-amd64": {
       "app_version": "22.24.0_1",
       "arch": "amd64",
-      "generated": "2026-12-23T13:55:15Z",
+      "generated": "2026-12-24T08:15:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1220,10 +1220,10 @@
         "total": 210
       }
     },
-    "24-pkg-latest": {
+    "24-pkg-latest-amd64": {
       "app_version": "24.24.0_1",
       "arch": "amd64",
-      "generated": "2026-12-23T13:55:53Z",
+      "generated": "2026-12-24T08:15:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2460,10 +2460,10 @@
         "total": 213
       }
     },
-    "26-pkg-latest": {
+    "26-pkg-latest-amd64": {
       "app_version": "26.15.1_1",
       "arch": "amd64",
-      "generated": "2026-12-23T13:56:58Z",
+      "generated": "2026-12-24T08:16:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [

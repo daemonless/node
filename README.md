@@ -24,7 +24,7 @@ JavaScript runtime built on Chrome's V8 engine, with npm included for building a
 | `24` / `24-pkg-latest` / `pkg` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 | `26` / `26-pkg-latest` / `latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
-**Architectures:** amd64
+**Architectures:** amd64, aarch64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`
 **Base:** FreeBSD 15.1
 
