@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T08:45:16Z",
+  "generated": "2026-12-25T11:55:35Z",
   "image": "node",
   "tags": {
     "22-pkg-latest-aarch64": {
       "app_version": "22.24.0",
       "arch": "aarch64",
-      "generated": "2026-12-24T08:36:58Z",
+      "generated": "2026-12-25T11:51:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -339,7 +339,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -1223,7 +1223,7 @@
     "24-pkg-latest-aarch64": {
       "app_version": "24.24.0",
       "arch": "aarch64",
-      "generated": "2026-12-24T08:37:04Z",
+      "generated": "2026-12-25T11:52:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1572,7 +1572,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2461,9 +2461,9 @@
       }
     },
     "26-pkg-latest-aarch64": {
-      "app_version": "26.15.0",
+      "app_version": "26.15.0_1",
       "arch": "aarch64",
-      "generated": "2026-12-24T08:37:09Z",
+      "generated": "2026-12-25T11:52:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2819,7 +2819,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2905,7 +2905,7 @@
               "MIT"
             ],
             "name": "node26",
-            "version": "26.15.0"
+            "version": "26.15.0_1"
           },
           {
             "licenses": [
