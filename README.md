@@ -26,7 +26,7 @@ JavaScript runtime built on Chrome's V8 engine, with npm included for building a
 
 **Architectures:** amd64, aarch64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`
-**Base:** FreeBSD 15.1
+**Base:** FreeBSD 15
 
 ---
 
