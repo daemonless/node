@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T14:21:53Z",
+  "generated": "2026-12-27T17:47:03Z",
   "image": "node",
   "tags": {
     "22-pkg-latest-amd64": {
       "app_version": "22.24.0_1",
       "arch": "amd64",
-      "generated": "2026-12-25T14:20:07Z",
+      "generated": "2026-12-27T17:46:02Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -347,21 +347,21 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp3",
-            "version": "1.19.0"
+            "version": "1.20.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libngtcp2",
-            "version": "1.26.0"
+            "version": "1.27.0"
           },
           {
             "licenses": [
@@ -410,14 +410,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1216,7 +1216,7 @@
     "24-pkg-latest-amd64": {
       "app_version": "24.24.0_1",
       "arch": "amd64",
-      "generated": "2026-12-25T14:20:26Z",
+      "generated": "2026-12-27T17:45:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1573,21 +1573,21 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp3",
-            "version": "1.19.0"
+            "version": "1.20.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libngtcp2",
-            "version": "1.26.0"
+            "version": "1.27.0"
           },
           {
             "licenses": [
@@ -1643,14 +1643,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -2449,7 +2449,7 @@
     "26-pkg-latest-amd64": {
       "app_version": "26.15.1_1",
       "arch": "amd64",
-      "generated": "2026-12-25T14:20:00Z",
+      "generated": "2026-12-27T17:46:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2820,21 +2820,21 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp3",
-            "version": "1.19.0"
+            "version": "1.20.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libngtcp2",
-            "version": "1.26.0"
+            "version": "1.27.0"
           },
           {
             "licenses": [
@@ -2905,14 +2905,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
