@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T14:59:44Z",
+  "generated": "2026-12-27T18:20:45Z",
   "image": "node",
   "tags": {
     "22-pkg-latest-aarch64": {
       "app_version": "22.24.0",
       "arch": "aarch64",
-      "generated": "2026-12-25T14:56:16Z",
+      "generated": "2026-12-27T18:17:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -417,7 +417,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1216,7 +1216,7 @@
     "24-pkg-latest-aarch64": {
       "app_version": "24.24.0",
       "arch": "aarch64",
-      "generated": "2026-12-25T14:56:21Z",
+      "generated": "2026-12-27T18:17:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1650,7 +1650,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -2449,7 +2449,7 @@
     "26-pkg-latest-aarch64": {
       "app_version": "26.15.0_1",
       "arch": "aarch64",
-      "generated": "2026-12-25T14:56:26Z",
+      "generated": "2026-12-27T18:17:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2912,7 +2912,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
