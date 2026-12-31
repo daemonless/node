@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T19:36:10Z",
+  "generated": "2026-12-31T09:54:05Z",
   "image": "node",
   "tags": {
     "22-pkg-latest-aarch64": {
-      "app_version": "22.24.0",
+      "app_version": "22.24.0_1",
       "arch": "aarch64",
-      "generated": "2026-12-27T19:32:38Z",
+      "generated": "2026-12-31T09:49:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -270,6 +270,20 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
@@ -347,21 +361,21 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp3",
-            "version": "1.19.0"
+            "version": "1.20.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libngtcp2",
-            "version": "1.26.0"
+            "version": "1.27.0"
           },
           {
             "licenses": [
@@ -389,7 +403,7 @@
               "MIT"
             ],
             "name": "node22",
-            "version": "22.24.0"
+            "version": "22.24.0_1"
           },
           {
             "licenses": [
@@ -410,7 +424,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -439,7 +453,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "licenses": [
@@ -1202,7 +1216,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 64,
+        "freebsd": 66,
         "go": 0,
         "java": 0,
         "node": 144,
@@ -1210,13 +1224,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 209
+        "total": 211
       }
     },
     "24-pkg-latest-aarch64": {
-      "app_version": "24.24.0",
+      "app_version": "24.24.0_1",
       "arch": "aarch64",
-      "generated": "2026-12-27T19:32:43Z",
+      "generated": "2026-12-31T09:49:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1481,6 +1495,20 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
@@ -1573,21 +1601,21 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp3",
-            "version": "1.19.0"
+            "version": "1.20.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libngtcp2",
-            "version": "1.26.0"
+            "version": "1.27.0"
           },
           {
             "licenses": [
@@ -1622,7 +1650,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.24.0"
+            "version": "24.24.0_1"
           },
           {
             "licenses": [
@@ -1643,7 +1671,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -1672,7 +1700,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "licenses": [
@@ -2435,7 +2463,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 67,
+        "freebsd": 69,
         "go": 0,
         "java": 0,
         "node": 144,
@@ -2443,13 +2471,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 212
+        "total": 214
       }
     },
     "26-pkg-latest-aarch64": {
-      "app_version": "26.15.0_1",
+      "app_version": "26.15.1_1",
       "arch": "aarch64",
-      "generated": "2026-12-27T19:32:49Z",
+      "generated": "2026-12-31T09:49:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2714,6 +2742,20 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
@@ -2820,21 +2862,21 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp3",
-            "version": "1.19.0"
+            "version": "1.20.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libngtcp2",
-            "version": "1.26.0"
+            "version": "1.27.0"
           },
           {
             "licenses": [
@@ -2884,7 +2926,7 @@
               "MIT"
             ],
             "name": "node26",
-            "version": "26.15.0_1"
+            "version": "26.15.1_1"
           },
           {
             "licenses": [
@@ -2905,7 +2947,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -2934,7 +2976,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "licenses": [
@@ -3704,7 +3746,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 72,
+        "freebsd": 74,
         "go": 0,
         "java": 0,
         "node": 144,
@@ -3712,7 +3754,7 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 217
+        "total": 219
       }
     }
   }
